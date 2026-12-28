@@ -2,9 +2,9 @@
 
 # Hi, I'm Dheresh Gajjala 👋
 
-### Data Engineer · Java Developer · GenAI Builder
+### GenAI Engineer · Full Stack Developer
 
-*5+ years building data pipelines, backend services, and AI-powered applications*
+*5+ years building full-stack applications and AI-powered products*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-dheresh007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dheresh007)
@@ -16,12 +16,12 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Data Engineer and Java developer** with **5+ years of experience** designing and building reliable data pipelines, REST APIs, and microservices — and, more recently, **GenAI-powered applications** that plug LLMs into real data workflows.
+I'm a **GenAI Engineer and Full Stack Developer** with **5+ years of experience** building end-to-end web applications — React frontends, Java/Spring Boot backends, REST APIs and microservices — and, more recently, **GenAI-powered products** that plug LLMs into real workflows.
 
-- 🔭 Currently building **LLM-enriched ETL pipelines** and AI data products
-- 🌱 Deepening expertise in **RAG systems, vector databases, and agentic workflows**
-- 💡 I care about the unglamorous parts that make systems trustworthy: **data quality, audit trails, idempotent loads, tests, and graceful failure handling**
-- 🎯 Open to **Data Engineering / Java / GenAI roles**
+- 🔭 Currently building **LLM-powered applications**: AI data pipelines, chatbots, and RAG systems
+- 🌱 Deepening expertise in **RAG, vector databases, prompt engineering, and agentic workflows**
+- 💡 I care about the unglamorous parts that make AI products trustworthy: **structured outputs, fallbacks, tests, and graceful failure handling**
+- 🎯 Open to **GenAI / Full Stack / Java roles**
 
 ---
 
@@ -35,6 +35,8 @@ I'm a **Data Engineer and Java developer** with **5+ years of experience** desig
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
+**GenAI / ML**
+
 **Data Engineering**
 
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
@@ -46,15 +48,13 @@ I'm a **Data Engineer and Java developer** with **5+ years of experience** desig
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
-**Backend & Frontend**
+**Full Stack**
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![REST API](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
-
-**GenAI / ML**
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -106,10 +106,10 @@ Full-stack **online banking application** with account management, fund transfer
 
 ## 🤝 Let's Connect
 
-I'm always up for talking **data engineering, Java microservices, or GenAI applications** — and I'm actively exploring new opportunities.
+I'm always up for talking **GenAI applications, full-stack development, or Java microservices** — and I'm actively exploring new opportunities.
 
 <div align="center">
 
-*"Clean data, honest pipelines, AI that earns its place in production."*
+*"Full-stack craft, AI that earns its place in production."*
 
 </div>
