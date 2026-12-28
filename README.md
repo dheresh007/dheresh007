@@ -18,6 +18,8 @@ Based in Kansas City. Open to GenAI and full-stack roles.
 
 **[ai-data-pipeline](https://github.com/dheresh007/ai-data-pipeline)** — ETL pipeline that cleans messy support-ticket exports, enriches each record with an LLM (category, sentiment, summary), and loads the result into SQLite with an insights report. The enrichment layer is provider-agnostic: any OpenAI-compatible endpoint works, with a deterministic offline fallback so a failed API call never loses a record. Cleaning is fully auditable — every fix is counted — and loads are idempotent. Python, standard library only, 16 tests.
 
+**[rag-doc-qa](https://github.com/dheresh007/rag-doc-qa)** — Retrieval-augmented document Q&A built from scratch: paragraph-aware chunking with overlap and heading tracking, embeddings, a cosine-similarity vector store, and answers cited to the exact source section, with a refusal path when retrieval finds nothing relevant. Runs fully offline with a deterministic hashing embedder and extractive answerer; switches to any OpenAI-compatible embedding model and LLM via environment variables, with graceful fallbacks at every stage. Python, standard library only, 24 tests.
+
 **[Online-Banking](https://github.com/dheresh007/Online-Banking)** — Full-stack banking application: account management, fund transfers, and transaction history, with role-based access control. Java, Spring Boot, React, MySQL.
 
 ### Currently
